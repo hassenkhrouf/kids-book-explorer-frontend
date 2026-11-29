@@ -42,6 +42,11 @@ During development, API calls are proxied using `proxy.conf.json`:
 
 - `/api` -> `http://localhost:8080`
 
+If the API cannot be reached, `BookService` falls back to a small bundled
+catalogue and keeps any newly added books in `localStorage`. That keeps the
+public demo browsable when the backend is offline; connect a real API to serve
+the full catalogue.
+
 ## Getting Started
 
 ### Prerequisites
